@@ -1,0 +1,13 @@
+langchain
+langchain-google-genai
+chromadb
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+playwright
+beautifulsoup4
+python-dotenv
+requests
+pdfminer.six
+tiktoken
